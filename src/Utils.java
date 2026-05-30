@@ -3,3 +3,7 @@ public class Utils {
         return "[Utils] " + text;
     }
 }
+
+    public static void log(String message) {
+        System.out.println(formatMessage(message));
+    }
